@@ -7,7 +7,7 @@ import requests
 import io
 
 # URL de l'API FastAPI (adapter selon où elle tourne)
-API_URL = "http://127.0.0.1:8000/predire"
+API_URL = "http://faux-billets-fastapi-3.onrender.com/predire"
 
 # Titre de l'application
 st.title("💶 Détection Automatique de Faux Billets")
@@ -52,3 +52,4 @@ if fichier is not None:
 
     except Exception as e:
         st.error(f"Erreur lors de l'envoi à l'API : {e}")
+
